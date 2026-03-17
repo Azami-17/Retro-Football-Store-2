@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Retro Football Store</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+/* Barra de navegación */
+
+.navbar{
+background:#000;
+color:white;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:15px;
+font-size:18px;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+}
+
+.navbar a:hover{
+text-decoration:underline;
+}
+
+/* Banner */
+
+.banner{
+background:linear-gradient(135deg,#111,#333);
+color:white;
+text-align:center;
+padding:60px 20px;
+position:relative;
+}
+
+.logo{
+position:absolute;
+top:20px;
+right:30px;
+width:80px;
+}
+
+.banner h1{
+font-size:45px;
+margin:0;
+}
+
+.banner p{
+font-size:20px;
+color:#ccc;
+margin-top:10px;
+}
+
+/* Presentación */
+
+.presentacion{
+background:white;
+padding:50px;
+text-align:center;
+margin:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.presentacion h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+.presentacion p{
+font-size:18px;
+color:#444;
+line-height:1.6;
+}
+
+/* Productos */
+
+.titulo{
+text-align:center;
+margin-top:40px;
+font-size:30px;
+}
+
+.productos{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:30px;
+}
+
+/* Tarjetas */
+
+.producto{
+background:white;
+width:320px;
+margin:20px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+overflow:hidden;
+transition:0.3s;
+}
+
+.producto:hover{
+transform:translateY(-10px);
+}
+
+.producto img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.info{
+padding:20px;
+}
+
+.stock{
+font-weight:bold;
+color:#333;
+}
+
+.proveedor{
+color:#666;
+font-size:14px;
+}
+
+button{
+width:100%;
+padding:12px;
+margin-top:10px;
+border:none;
+background:#007BFF;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+/* Contacto */
+
+.contacto{
+background:#eee;
+padding:40px;
+text-align:center;
+}
+
+/* Footer */
+
+.footer{
+text-align:center;
+padding:30px;
+color:#777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="navbar">
+
+<a href="#">Inicio</a>
+<a href="#productos">Productos</a>
+<a href="#contacto">Contacto</a>
+
+</div>
+
+
+<div class="banner">
+
+<img src="logo.png" class="logo">
+
+<h1>Retro Football Store</h1>
+
+<p>Camisas retro de fútbol</p>
+
+</div>
+
+
+<div class="presentacion">
+
+<h2>Sobre nuestra empresa</h2>
+
+<p>
+Retro Football Store es una tienda especializada en la distribución de ropa de fútbol vintage y retro. 
+Nuestro objetivo es ofrecer a emprendedores y revendedores lotes de camisetas, sudaderas y prendas deportivas con estilos únicos y gran valor histórico dentro del mundo del fútbol.
+</p>
+
+<p>
+Trabajamos junto a nuestro proveedor oficial <b>Vintage Zone</b>, garantizando productos de alta calidad con una selección que combina artículos vintage auténticos y diseños modernos inspirados en clubes y selecciones icónicas.
+</p>
+
+<p>
+Nuestros lotes están diseñados para facilitar la reventa, ofreciendo variedad de tallas, estilos y precios competitivos para impulsar negocios dentro del mercado de la moda deportiva retro.
+</p>
+
+</div>
+
+
+<h2 class="titulo" id="productos">Productos</h2>
+
+
+<div class="productos">
+
+
+<div class="producto">
+
+<img src="sudaderas.jpg">
+
+<div class="info">
+
+<h3>10x Sudaderas de fútbol</h3>
+
+<p><b>Precio:</b> 745K COP</p>
+
+<p class="proveedor">Proveedor: Vintage Zone</p>
+
+<p class="stock">Stock: <span id="stock1">7</span> lotes</p>
+
+<button onclick="comprar(1)">Comprar lote</button>
+
+</div>
+
+</div>
+
+
+<div class="producto">
+
+<img src="replicas.jpg">
+
+<div class="info">
+
+<h3>10x Camisas fútbol réplicas</h3>
+
+<p><b>Precio:</b> 265K COP</p>
+
+<p class="proveedor">Proveedor: Vintage Zone</p>
+
+<p class="stock">Stock: <span id="stock2">7</span> lotes</p>
+
+<button onclick="comprar(2)">Comprar lote</button>
+
+</div>
+
+</div>
+
+
+<div class="producto">
+
+<img src="premium.jpg">
+
+<div class="info">
+
+<h3>10x Camisas fútbol premium</h3>
+
+<p><b>Precio:</b> 565K COP</p>
+
+<p class="proveedor">Proveedor: Vintage Zone</p>
+
+<p class="stock">Stock: <span id="stock3">7</span> lotes</p>
+
+<button onclick="comprar(3)">Comprar lote</button>
+
+</div>
+
+</div>
+
+
+<div class="producto">
+
+<img src="vintage.jpg">
+
+<div class="info">
+
+<h3>10x Camisas fútbol vintage</h3>
+
+<p><b>Precio:</b> 400K COP</p>
+
+<p class="proveedor">Proveedor: Vintage Zone</p>
+
+<p class="stock">Stock: <span id="stock4">7</span> lotes</p>
+
+<button onclick="comprar(4)">Comprar lote</button>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<div class="contacto" id="contacto">
+
+<h2>Contacto</h2>
+
+<p>Email: retrofootballstore@gmail.com</p>
+
+<p>Instagram: @retrofootballstore</p>
+
+<p>Proveedor oficial: Vintage Zone</p>
+
+</div>
+
+
+<div class="footer">
+
+Retro Football Store — Proveedor oficial: Vintage Zone
+
+</div>
+
+
+<script>
+
+function comprar(producto){
+
+let stock = document.getElementById("stock"+producto);
+
+let cantidad = parseInt(stock.innerText);
+
+if(cantidad > 0){
+
+cantidad--;
+
+stock.innerText = cantidad;
+
+if(cantidad <= 2){
+alert("¡Últimos lotes disponibles!");
+}
+
+}else{
+
+alert("Producto agotado");
+
+}
+
+}
+
+</script>
+
+
+</body>
+
+</html>
